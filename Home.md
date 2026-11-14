@@ -1,6 +1,6 @@
 # Parallel LLM Inference — GitHub Wiki
 
-**Project:** parallel batch sentiment classification using PyTorch, Hugging Face Transformers, and spawned worker processes.
+**Project:** parallel batch sentiment classification using PyTorch, Hugging Face Transformers, and spawned worker processes; also includes offline mode.
 
 The default inference backend loads `Qwen/Qwen2.5-0.5B-Instruct` independently on each selected CUDA GPU (or on CPU). An offline `--mock` path replaces the LLM with a deterministic keyword heuristic so queueing and JSONL output can be exercised without model downloads.
 
