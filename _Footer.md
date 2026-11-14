@@ -1,1 +1,2 @@
-[Home](Home) · [HLD](System-Architecture) · [LLD](Low-Level-Design) · [CLI](CLI-Reference) · [Testing](Testing-and-Validation)
+[Home](Home) · [HLD](System-Architecture) · [LLD](Low-Level-Design) · [CLI](CLI-Reference) · [Testing](Testing-and-Validation).
+This project is licensed under the Apache License, Version 2.0.© 2026 Sudhanshu Shukla · Licensed under the Apache License, Version 2.0.
