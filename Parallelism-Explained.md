@@ -10,4 +10,4 @@
 | Pipeline parallelism | **No** | Splits model layers/stages across accelerators |
 | HTTP serving / vLLM | **No** | Exposes a service with a scheduler and request endpoints |
 
-An unrelated uploaded notebook in `legacy/parallel_llm_inference_colab.ipynb` does demonstrate **DDP training**. It is retained as original material but does not implement the batch inference described here.
+An unrelated uploaded notebook in `parallel_llm_inference_colab.ipynb` does demonstrate **DDP training**. It is retained as original material but does not implement the batch inference described here.

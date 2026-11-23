@@ -1,19 +1,19 @@
-# Publishing to GitHub
+# Edit and publish the Wiki
 
-1. **Code repository:** extract the complete repository ZIP and commit the folder contents to your GitHub code repository; GitHub does not automatically unzip uploaded archives.
-2. **Wiki repository:** enable **Wikis** under the code repository's Settings → General → Features and create its first **Home** page.
-3. From the **extracted package root** containing `wiki/` and `scripts/`, run:
+The code and GitHub Wiki have separate Git repositories. Use the **Edit** button on the [published Wiki](https://github.com/su394611-del/Parallel-LLM-Inference/wiki), or clone the Wiki to update several pages together.
 
-```powershell
-.\scripts\publish-wiki.cmd -Owner YOUR_USERNAME -Repository YOUR_REPO_NAME -DryRun
+```sh
+git clone https://github.com/su394611-del/Parallel-LLM-Inference.wiki.git
+cd Parallel-LLM-Inference.wiki
 ```
 
-4. Review the diff, then publish:
+Edit the relevant Markdown files. Review the diff and preview Mermaid diagrams on GitHub after publishing. You need write access to push.
 
-```powershell
-.\scripts\publish-wiki.cmd -Owner YOUR_USERNAME -Repository YOUR_REPO_NAME
+```sh
+git diff
+git add -- Home.md
+git commit -m "Update wiki home"
+git push
 ```
 
-5. Type `PUBLISH` to confirm. The script clones `https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.wiki.git`, copies the Wiki Markdown pages, commits and pushes **without force**.
-
-The `.cmd` launcher avoids script-signature blocking without changing persistent PowerShell policy. The script uses a unique temporary checkout, so it does not collide with prior `.wiki-publish-*` folders. It never deletes existing remote Wiki pages, and it cleans up only the temp clone it created. See the root `PUBLISHING.md` for more detail.
+The example stages `Home.md`. Substitute the filenames you edited. Make code or GitHub Pages changes in the [project repository](https://github.com/su394611-del/Parallel-LLM-Inference).

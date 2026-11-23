@@ -9,4 +9,4 @@ Open `Parallel_LLM_Inference_Colab_Kaggle.ipynb` in Colab, Kaggle, JupyterLab or
 
 Launching spawned worker processes from a standalone Python file avoids common Jupyter/Windows pickling problems. Notebook execution directly via `%run` is not recommended for the multiprocessing worker loop.
 
-**Do not confuse with** uploaded `legacy/parallel_llm_inference_colab.ipynb`, which teaches **distributed training using DDP**, not inference.
+**Do not confuse with** uploaded `parallel_llm_inference_colab.ipynb`, which teaches **distributed training using DDP**, not inference.

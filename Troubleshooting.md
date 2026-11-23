@@ -2,10 +2,8 @@
 
 | Error / symptom | Likely cause | Remedy |
 |---|---|---|
-| `not a git repository` | Extracted ZIP has no `.git` | Git-clone a target code repo; use the Wiki publishing launcher for a separate Wiki clone |
+| `not a git repository` | Extracted ZIP has no `.git` | Clone the code repository, or follow [[Publishing]] to clone the Wiki. |
 | `.ps1 not digitally signed` | Restricted PowerShell policy | Review and run the provided `.cmd` launcher for a process-local override |
-| `publish-wiki.ps1 not recognized` | Wrong working folder | Run from package root containing both `scripts` and `wiki` |
-| Stale `.wiki-publish-*` checkout | Older publishing script used fixed path | New script creates a unique temp folder and cleans only its own clone |
 | `ModuleNotFoundError` | Missing dependencies in selected Python | `python -m pip install -r requirements.txt` |
 | CUDA unavailable | CPU-only PyTorch, driver/device mismatch | Check torch CUDA build, GPU driver, CUDA wheel |
 | CUDA out of memory | Too-large model replica / batch | Decrease batch size, input tokens, output tokens; ensure enough VRAM per GPU |

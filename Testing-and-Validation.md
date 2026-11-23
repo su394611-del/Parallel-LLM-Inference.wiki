@@ -3,11 +3,11 @@
 ## 1. Syntax and data integrity
 
 ```powershell
-python -m py_compile parallel_llm_inference.py
-python scripts/validate-package.py
+python -m py_compile parallel_llm_inference.py parallel_llm_inference_corrected_kaggle.py
+python -m json.tool Parallel_LLM_Inference_Colab_Kaggle.ipynb > $null
 ```
 
-The validation helper verifies required assets, notebook JSON structure, source compilation, JSONL records, Mermaid fences and local Markdown wiki links.
+These commands verify script syntax and notebook JSON structure. The offline run below also checks that the sample JSONL can be processed.
 
 ## 2. Offline functional smoke test
 
